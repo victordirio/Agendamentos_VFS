@@ -170,7 +170,7 @@ litellm>=1.91.5; platform_machine == "armv7l"
 pydantic>=2.14.3,<3.0
 # MCP wire types and protocol versions for /mcp (MIT, only needs pydantic). Not the full `mcp` SDK, which is ASGI
 # (starlette/uvicorn). ~15MB once loaded, so only imported on the first authenticated /mcp request.
-mcp-types>=2.3.0,<3.0
+mcp-types>=2.4.0,<3.0
 # For MCP LLM server
 authlib>=1.9.8,<2.0
 # BM25 relevance trimming for large snapshots (pure Python, no ML)
